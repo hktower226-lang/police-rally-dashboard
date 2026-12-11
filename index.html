@@ -206,7 +206,7 @@ async function main(){
   }));
   places.push(...(extra.places||[]).map(p=>({...p,sourceSheet:"추가",kind:"별도 장소",police:"",siteNote:p.note||""})));
   const deferredNames=new Set(["영통역 우미린","망포역 대우","장현반다비체육센타","안산 아라종합건설","업무시설(주)영신","이인건설","김량장동 공동주택·업무시설 신축공사 (다원종합건설)","(주)우건","고림2지구 동문건설","동아건설산업"]);
-  const combinedSiteNames=new Set(["양산동 헤리티지자이 2블럭","원삼 동일하이빌2BL","평택 지제역 영신지구 2블럭 한화건설 (무인 소형)"]);
+  const combinedSiteNames=new Set(["양산동 헤리티지자이 2블럭","원삼 동일하이빌2BL","평택 지제역 영신지구 2블럭 한화건설 (무인 소형)","평택고덕 태왕건설 33블럭"]);
   const explicitExcluded=places.filter(p=>deferredNames.has(p.name));
   const stopped=places.filter(p=>!p.permanent&&!deferredNames.has(p.name)&&/공사\s*중지|공사\s*중단|자금 사정으로 공사 중지|^중단$/.test(String(p.siteNote||"").split(" / ")[0]||"")&&!/재개/.test(String(p.siteNote||"").split(" / ")[0]||""));
   const excluded=[...explicitExcluded,...stopped];
@@ -221,6 +221,7 @@ async function main(){
    if(p.name==="양산동 헤리티지자이 1블럭")p.siteNote="1·2블럭 동일 현장으로 신고 장소 통합 (각 블럭별 출입구 현장 확인) / "+p.siteNote;
    if(p.name==="평택고덕 태왕건설 33블럭")p.addressWarning="기존 ABC37블럭과 동일 현장 여부 및 별도 지번 확인";
    if(p.name==="평택 지제역 한화건설")p.siteNote="동일 현장 내 대형·무인 소형 포함, 신고 장소 1건으로 통합 / "+p.siteNote;
+   if(p.name==="평택고덕ABC37블럭태왕건설")p.siteNote="별도 33블럭 기록은 신고목록에서 제외. 블럭번호 상이 기록이므로 원본 자료 확인 필요 / "+p.siteNote;
    if(p.name==="원삼 동일하이빌1BL")p.siteNote="동일하이빌 1·2BL 동일 현장으로 신고 장소 통합 / 2BL 주소: 경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D1-2BL / "+p.siteNote;
    if(p.name==="온누리교회 수원캠퍼스 신축공사")p.addressWarning="기흥구 영덕동: 용인동부·서부 관할 사전 확인";
    p.comparison=classify(p);
