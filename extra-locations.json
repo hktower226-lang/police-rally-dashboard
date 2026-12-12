@@ -36,6 +36,34 @@
       "branch": "북부",
       "permanent": true,
       "note": "정기 집회신고에 항상 포함 · 첫 신고는 신규로 표시"
+    },
+    {
+      "id": "nw-chopyeong-middle-school",
+      "name": "초평중학교",
+      "address": "경기도 의왕시 초평동 57-3",
+      "branch": "북서",
+      "note": "북서지부 별도 집회신고 신청 장소"
+    },
+    {
+      "id": "nw-gunpo-uiwang-education",
+      "name": "군포의왕교육지원청",
+      "address": "경기도 군포시 청백리길 17 (금정동)",
+      "branch": "북서",
+      "note": "북서지부 별도 집회신고 신청 장소 · 관할 교육지원청"
+    },
+    {
+      "id": "nw-jesus-holiness-church",
+      "name": "예수교대한성결교회",
+      "address": "서울특별시 종로구 인왕산로1가길 11",
+      "branch": "북서",
+      "note": "북서지부 별도 집회신고 신청 장소 · 서울 관할 경찰서, 제출 전 관할 확인"
+    },
+    {
+      "id": "nw-gocheon-church",
+      "name": "고천교회",
+      "address": "경기도 의왕시 왕곡동 298-2 외 9필지",
+      "branch": "북서",
+      "note": "북서지부 별도 집회신고 신청 장소 · 다필지 중 실제 집회 위치 확인"
     }
   ]
 }
