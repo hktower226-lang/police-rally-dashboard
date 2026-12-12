@@ -1011,6 +1011,46 @@
       "police": "분당경찰서",
       "confirmed": true,
       "permanent": true
+    },
+    {
+      "id": "nw-chopyeong-middle-school",
+      "source_sheet": "추가",
+      "name": "초평중학교",
+      "address": "경기도 의왕시 초평동 57-3",
+      "stable_key": "추가|초평중학교|경기도의왕시초평동57-3",
+      "police": "의왕경찰서",
+      "confirmed": true,
+      "source_note": "북서지부 별도 집회신고 신청 장소"
+    },
+    {
+      "id": "nw-gunpo-uiwang-education",
+      "source_sheet": "추가",
+      "name": "군포의왕교육지원청",
+      "address": "경기도 군포시 청백리길 17 (금정동)",
+      "stable_key": "추가|군포의왕교육지원청|경기도군포시청백리길17(금정동)",
+      "police": "군포경찰서",
+      "confirmed": true,
+      "source_note": "북서지부 별도 집회신고 신청 장소 · 관할 교육지원청"
+    },
+    {
+      "id": "nw-jesus-holiness-church",
+      "source_sheet": "추가",
+      "name": "예수교대한성결교회",
+      "address": "서울특별시 종로구 인왕산로1가길 11",
+      "stable_key": "추가|예수교대한성결교회|서울특별시종로구인왕산로1가길11",
+      "police": "서울종로경찰서",
+      "confirmed": false,
+      "source_note": "북서지부 별도 집회신고 신청 장소 · 서울 관할 경찰서, 제출 전 관할 확인"
+    },
+    {
+      "id": "nw-gocheon-church",
+      "source_sheet": "추가",
+      "name": "고천교회",
+      "address": "경기도 의왕시 왕곡동 298-2 외 9필지",
+      "stable_key": "추가|고천교회|경기도의왕시왕곡동298-2외9필지",
+      "police": "의왕경찰서",
+      "confirmed": true,
+      "source_note": "북서지부 별도 집회신고 신청 장소 · 다필지 중 실제 집회 위치 확인"
     }
   ],
   "review_pending": [],
